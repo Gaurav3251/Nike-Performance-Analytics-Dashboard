@@ -53,6 +53,7 @@ Spend, revenue, return on ad spend and engagement KPIs, with campaign type compa
 Media value, mentions, engagement and share of voice KPIs, with athlete sentiment, sales attribution by sport and ROI by athlete.
 
 - Attributed sales are spread evenly across athletes, with no single athlete above 12% of the total.
+- The three largest contracts take about 84% of contract value but deliver about 28% of attributed sales.
 
 ### Channel and Funnel Insights
 
@@ -62,15 +63,6 @@ Revenue and profit by sales channel, the marketing funnel, spend against revenue
 
 - Online, Mobile App and In-Store each contribute about one third of revenue, so there is no single-channel dependency.
 - About 8% of ad clicks convert.
-
-### Ambassador and Campaign Analysis
-
-![Ambassador and Campaign Analysis](screenshots/Ambassador%20and%20Campaign%20Analysis.png)
-
-Contract value and attributed sales by athlete, the top five athletes by sales and media value, and marketing spend against revenue by campaign type.
-
-- The three largest contracts (LeBron James, Kevin Durant, Cristiano Ronaldo) take about 84% of contract value but deliver about 28% of attributed sales.
-- Future ambassador spend should be tested against expected sales return, not contract size or profile alone.
 
 ### Additional Pages
 
